@@ -1,0 +1,10 @@
+{
+  "koch": {
+    "sounds": [
+      {
+        "name": "banya:koch",
+        "volume": 1.0
+      }
+    ]
+  }
+}

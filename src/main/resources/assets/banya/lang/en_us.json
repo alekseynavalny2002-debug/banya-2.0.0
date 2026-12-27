@@ -1,0 +1,12 @@
+{
+  "itemGroup.banya": "Banya",
+  "item.banya.banya": "Banya",
+  "item.banya.venik": "Bath Broom",
+  "item.banya.banya_hat": "Bath Hat",
+  "block.banya.banya_stove": "Banya Stove",
+  "hud.banya.temperature": "Banya temperature: %s °C",
+  "hud.banya.danger": "Overheating! Get out!",
+  "message.banya.no_room": "You need a flat clear area 7x7 and 5 blocks high",
+  "death.attack.banya_overheat": "%1$s overheated in the banya",
+  "death.attack.banya_overheat.player": "%1$s overheated in the banya while escaping %2$s"
+}
